@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/jpg" href="image/aura.jpg" />
+    <title>contact</title>
+  </head>
+  <body>
+    <a href="index.html">retour à l'aceuille</a>
+
+    <h1>Training Spot</h1>
+
+    <strong>Adresse :</strong> 123 Avenue de la République, 75011 Paris
+    <br /><strong>Téléphone :</strong> +33 1 23 45 67 89
+
+    <br /><strong>E-mail :</strong> contact@trainingspot.com
+
+    <a href="mailto:contact@trainingspot.com">Envoyer un e-mail</a>
+
+    <br /><a href="tel:+33123456789">Appeler le centre</a>
+
+    <h3>Horaires d'ouverture</h3>
+    <ul>
+      <li>Lundi au vendredi : 08h00 - 18h00</li>
+      <li>Samedi : 09h00 - 13h00</li>
+      <li>Dimanche : Fermé</li>
+    </ul>
+
+    <h3>Nous trouver</h3>
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d357586.44234720845!2d-74.33570024094828!3d45.557484958152905!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cc91a541c64b70d%3A0x654e3138211fefef!2zTW9udHLDqWFsLCBRQw!5e0!3m2!1sfr!2sca!4v1794227074512!5m2!1sfr!2sca"
+      width="600"
+      height="450"
+      style="border: 0"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="strict-origin-when-cross-origin"
+    ></iframe>
+    <br />
+    <h3>FORMULAIRE D'INSCRIPTION</h3>
+    <h4>Informations personnelles</h4>
+
+    <form methode="post">
+      <label for="Nom">Nom:</label>
+      <input type="text" id="Nom" name="Nom" placeholder="ridich" required />
+      <br /><br /><label for="Postnom">Postnom:</label>
+      <input
+        type="text"
+        id="Postnom"
+        name="Postnom"
+        placeholder="moses"
+        required
+      /><br /><br />
+      <label for="Prenom">Prenom:</label>
+      <input
+        type="text"
+        id="Prenom"
+        name="Prenom"
+        placeholder="ramser"
+        required
+      /><br /><br />
+      <label for="Sexe-Homme">Homme:</label>
+      <input type="radio" id="Sexe-Homme" name="Sexe" value="Homme" />
+      <label for="Sexe-Femme">Femme:</label>
+      <input
+        type="radio"
+        id="Sexe-Femme"
+        name="Sexe"
+        value="Femme"
+      /><br /><br />
+      <label for="Date de naissance">Date de naissance:</label>
+      <input
+        type="date"
+        id="Date de naissance"
+        name="Date de naissance"
+        required
+      /><br /><br />
+      <label for="Age">Age</label>
+      <input
+        type="number"
+        id="Age"
+        name="Age"
+        min="20"
+        max="45"
+        placeholder="Ex:24"
+      /><br /><br />
+      <label for="Nationalite">Nationalite:</label>
+      <select id="Nationalite" name="Nationalite" required>
+        <br /><br />
+        <option value="" disabled selected>choisir une Nationalite</option>
+        <option value="CD">congolaise(RDC)</option>
+        <option value="FR">francaise</option>
+        <option value="CA">canadienne</option>
+        <br /><br /></select
+      ><br /><br />
+      <label for="Ville d'origine">Ville d'origine:</label>
+      <select id="Ville d'origine" name="Ville d'origine" aria-placeholder="selectoinnez">
+        <optgroup label="Nord du congo">
+          
+          <option value="Kisangani">Kisangani</option>
+          <option value="Gbadolite">Gbadolite</option>
+          <option value="Gemena">Gemene</option>
+        </optgroup>
+        <optgroup label="centre du congo">
+          <option value="Mbuji-mayi">buji-mayi</option>
+          <option value="Kananga">Kananga</option>
+          <option value="Tshikapa">Tshikapa</option>
+        </optgroup>
+        <optgroup label="Sud du congo">
+          <option value="Lubumbashi">Lubumbashi</option>
+          <option value="Kolwezi">Kolwezi</option>
+          <option value="Likasi">Likasi</option>
+        </optgroup>
+        <optgroup label="Est du congo">
+          <option value="beni">beni</option>
+          <option value="nord kivu">nord kivu</option>
+          <option value="sud kivu">sud kivu</option>
+        </optgroup>
+        <optgroup label="Ouest du congo">
+          <option value="Kinshasa">Kinshasa</option>
+          <option value="Matadi">Matadi</option>
+          <option value="Boma">Boma</option>
+        </optgroup>
+      </select>
+      <h4>Coordonnées</h4>
+      <label for="Adresse e-mail">Adresse e-mail:</label>
+      <input
+        type="email"
+        id="Adresse e-mail"
+        name="Adresse e-mail"
+        placeholder="ericmugo@gmail"
+        required
+      /><br /><br />
+      <label for="Numero de telephone">Numero de telephone:</label>
+      <input
+        type="text"
+        id="Numero de telephone"
+        name="Numero de telephone"
+        placeholder="+33 889 456"
+        required
+      /><br /><br />
+      <label for="Adresse physique">Adresse physique:</label>
+      <input
+        type="text"
+        id="Adresse physique"
+        name="Adresse physique"
+        required
+      />
+
+      <h4>Informations sur la formaion</h4>
+      <label for="Formation souhaité">Formation souhaité:</label>
+      <select id="Formation souhaité" name="Formation souhaité" multiple>
+        <option value="" disabled selected>Choisir une formation</option>
+        <option value="Anglais professionnel">Anglais professionnel</option>
+        <option value="Programmation fullstack">Programmation fullstack</option>
+        <option value="Marketing Digital">Marketing Digital</option>
+        <option value="Managmennt et Leadership">
+          Managmennt et Leadership
+        </option>
+        <option value="Cybersecurite">Cybersecurite</option></select
+      ><br /><br />
+      <label for="Niveau de connaissance en informatique"
+        >Niveau de connaissance en informatique:</label
+      >
+      <select
+        id="Niveau de connaissance informatique"
+        name="Niveau de 
+        connaissance informatique"
+        required
+      >
+        <option value="" disabled selected>Choisir voetre niveau</option>
+        <option value="Debutant">Debutant</option>
+        <option value="Intermediare">Intermediare</option>
+        <option value="Avancé">Avancé</option>
+      </select>
+      <br /><br />
+      <label for="Date souhaité pour commencé"
+        >Date souhaité pour commencé:</label
+      >
+      <input
+        type="date"
+        id="Date souhaité pour commencé"
+        name="Date souhaité 
+      pour commencé"
+      /><br /><br />
+      <label for="Heure préférée">Heure préférée:</label>
+      <input type="time" id="Heure préférée" /><br /><br />
+      <label for="Couleur préférée pour le badget de l'apprenant"
+        >Couleur préférée pour le badget de l'apprenant:</label
+      >
+      <input
+        type="color"
+        id="Couleur préférée pour le badget de l'apprenant"
+        name="Couleur préférée pour le badget de l'apprenant"
+      /><br /><br />
+      <h4>Information complementaires</h4>
+
+      <label for="Langages informatiques deja connus"
+        >Langages informatiques deja connus:</label
+      >
+      <select
+        id="Langages informatiques deja connus"
+        name="Langages informatiques deja connus"
+        multiple
+        size="1"
+      >
+        <option value="" disabled selected>selectionnez vos langages</option>
+        <option value="HTML-CSS">HTML-CSS</option>
+        <option value="javascript">javascript</option>
+        <option value="python">python</option>
+        <option value="PHP">PHP</option>
+        <option value="SQL">SQL/bases de données</option></select
+      ><br /><br />
+
+      <label for="Competences informatiques">Competences informatiques:</label>
+      <select id="Competences informatiques" name="Competences informatiques">
+        <option value="disable selected">
+          choissisez une competence principal
+        </option>
+        <option value="Programmation fullstack et developpement web">
+          Programmation fullstack et developpement web
+        </option>
+        <option value="markreting digital et outils numerique">
+          markreting digital et outils numerique
+        </option>
+        <option value="cybersecurite et reseaux">
+          cybersecurite et reseaux
+        </option>
+
+        <option value="mangment et gestion de projet">
+          mangment et gestion de projet
+        </option>
+        <option value="bureautique et outils de base">
+          bureautique et outils de base
+        </option></select
+      ><br /><br />
+      <label for="Une photo de l'apprenant">Une photo de l'apprenant:</label>
+      <input
+        type="file"
+        id="photo"
+        name="photo apprenant"
+        accept="image/*"
+        required
+      />
+      <br /><br />
+      <label for="Un message de motivation">Un message de motivation:</label>
+      <textarea
+        id="message"
+        name="message"
+        rows="6"
+        cols="48"
+        placeholder="Saisisez votre texte ici..."
+        required
+      ></textarea>
+      <h4>Validation</h4>
+      <label>
+        <input type="checkbox" name="conditions" />j'accepte les conditions
+        d'inscription
+      </label>
+      <br /><br />
+      <button type="submit">Envoyer</button>
+      <button type="reset">Réinitialiser</button>
+    </form>
+  </body>
+</html>
